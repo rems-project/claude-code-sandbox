@@ -104,6 +104,7 @@ cmd=(
   $target_cmd
 )
 mkdir -m 0700 -p $CLAUDE_SBX_TMP $CLAUDE_SBX_HOME
+command ln -fsn $CLAUDE_SBX_TMP/claude-${UID} /tmp/claude-${UID}
 exec $cmd
 
 # vim: fdm=marker :

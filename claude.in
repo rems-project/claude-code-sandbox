@@ -60,8 +60,6 @@ bwopt=(
   --bind $CLAUDE_SBX_TMP /tmp
   --dir $XDG_RUNTIME_DIR
   --bind $CLAUDE_SBX_HOME $HOME
-
-  $(r ~/.nix-profile)
 )
 
 # Compiled BPF syscall filter.

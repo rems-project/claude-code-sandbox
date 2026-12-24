@@ -30,3 +30,9 @@
 
 ## Make the list of system packages readable — Arch:
 # bwopt+=( $(r /etc/pacman.{conf,d} /var/lib/pacman) )
+
+## Nix profile
+# bwopt+=( $(r ~/.nix-profile) )
+
+## Nix profiles
+# [[ -h ~/.nix-profile ]] && T=$(readlink ~/.nix-profile) && bwopt+=( $(r ${T:h}) $(ln $T ~/.nix-profile) )
